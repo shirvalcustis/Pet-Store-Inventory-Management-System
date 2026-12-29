@@ -60,18 +60,6 @@ I added a delete option with a confirmation prompt, followed by a message once t
 
 The prompt gives users a chance to cancel, which helps prevent records from being deleted by accident.
 
-### Feature 4: RSS Feed
-
-![RSS Feed Screenshot](img/rss.png)
-
-**What I Built:**
-
-I included an RSS feed within the application.
-
-**Why It Matters:**
-
-It brings updates from an outside source directly into the site.
-
 ## 4. Technologies and Tools
 
 - **PHP:** Handled the application logic and form processing.
