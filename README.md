@@ -1,7 +1,5 @@
 # Pet Store Web Application
 
-**Developed by Shirval Custis**
-
 ## Project Overview
 
 This project focused on building a PHP and MySQL web application for managing pet store records. The application allows users to view, edit, and delete store information, with validation to catch bad input before it reaches the database. It also includes an image carousel with my own images and an RSS feed.
