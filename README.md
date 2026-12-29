@@ -1,4 +1,4 @@
-# Pet Store Web App
+# Pet Store Web Application
 
 **Developed by Shirval Custis**
 
