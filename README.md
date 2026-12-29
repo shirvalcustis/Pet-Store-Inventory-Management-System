@@ -58,4 +58,27 @@ I added a delete option with a confirmation prompt, followed by a message once t
 
 **Why It Matters:**
 
-The prompt gives users a chance to
+The prompt gives users a chance to cancel, which helps prevent records from being deleted by accident.
+
+### Feature 4: RSS Feed
+
+![RSS Feed Screenshot](img/rss.png)
+
+**What I Built:**
+
+I included an RSS feed within the application.
+
+**Why It Matters:**
+
+It brings updates from an outside source directly into the site.
+
+## 4. Technologies and Tools
+
+- **PHP:** Handled the application logic and form processing.
+- **MySQL:** Stored the pet store records.
+- **HTML:** Structured the web pages.
+- **CSS:** Styled the pages and layout.
+
+## 5. Project Takeaways
+
+This project gave me practical experience connecting a web application to a database, managing records, and validating user input. It also strengthened my understanding of how front-end pages and back-end code work together.
