@@ -2,51 +2,60 @@
 
 **Developed by Shirval Custis**
 
-A PHP and MySQL web app for managing pet store records. It lets users view, edit, and delete store information, with validation to catch bad input before it reaches the database. It also includes an image carousel with my own images and an RSS feed.
+## Project Overview
 
-## Features
+This project focused on building a PHP and MySQL web application for managing pet store records. The application allows users to view, edit, and delete store information, with validation to catch bad input before it reaches the database. It also includes an image carousel with my own images and an RSS feed.
 
-* Image carousel on the home page
-* View pet store records pulled from a MySQL database
-* Edit existing records
-* Input validation with pass and fail feedback
-* Confirmation prompt before deleting a record
-* RSS feed
+## 1. Home Page
 
-## Built With
+The home page features an image carousel that displays my own images.
 
-* PHP
-* MySQL
-* HTML/CSS
-
-## Local Setup
-
-View the app locally: [http://localhost/repos/lis4381/](http://localhost/repos/lis4381/)
-
-*Note: This link only works on a machine running the project on a local server.*
-
-## Screenshots
-
-### Carousel
 ![Carousel Screenshot](img/carousel.png)
 
-### Index
+## 2. Pet Store Records
+
+The index page displays pet store records pulled from a MySQL database, giving users one place to review store information and choose a record to edit or delete.
+
 ![Index Screenshot](img/index2.png)
 
-### Edit Pet Store (`edit_petstore.php`)
+## 3. Features
+
+### Feature 1: Editing Records
+
 ![Edit Pet Store Screenshot](img/editpetstore.png)
 
-### Passed Validation
+**What I Built:**
+
+I created an edit page (`edit_petstore.php`) that allows users to update the information for an existing pet store.
+
+**Why It Matters:**
+
+Store information can change, so users need a way to keep records accurate without removing and recreating them.
+
+### Feature 2: Input Validation
+
 ![Passed Validation Screenshot](img/passedpetstore.png)
 
-### Failed Validation
 ![Failed Validation Screenshot](img/failedpetstore.png)
 
-### Delete Record Prompt
+**What I Built:**
+
+I added input validation with feedback that shows users whether their changes passed or failed.
+
+**Why It Matters:**
+
+Validation helps catch bad input before it reaches the database and lets users know when something needs to be corrected.
+
+### Feature 3: Deleting Records
+
 ![Delete Record Prompt Screenshot](img/deleterecord.png)
 
-### Successfully Deleted Record
 ![Successfully Deleted Record Screenshot](img/deletedrecord.png)
 
-### RSS Feed
-![RSS Feed Screenshot](img/rss.png)
+**What I Built:**
+
+I added a delete option with a confirmation prompt, followed by a message once the record has been removed.
+
+**Why It Matters:**
+
+The prompt gives users a chance to
