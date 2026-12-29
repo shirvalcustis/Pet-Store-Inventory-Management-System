@@ -17,7 +17,7 @@ $statement->execute();
 <meta name="description" content="Petstore management system.">
 <meta name="author" content="Shirval Custis">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
-<title>lis4381 - Assignment 5</title>
+<title>LIS4381 - Assignment 5</title>
 <?php include_once("../css/include_css.php"); ?>
 </head>
 <body>
